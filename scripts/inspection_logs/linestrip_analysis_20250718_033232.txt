@@ -1,0 +1,899 @@
+
+📂 Mapp: ../annotations/20180625_40xlbygg_59.12134_18.08344_65
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0000.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 421.9 → 247.5 | ✅
+  - lane_left_marked: 7 points | y: 578.0 → 246.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.9 → 291.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0001.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 421.9 → 247.9 | ✅
+  - lane_left_marked: 7 points | y: 578.0 → 247.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.9 → 279.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0002.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 426.5 → 251.2 | ✅
+  - lane_left_marked: 7 points | y: 578.0 → 251.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.2 → 278.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0003.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 431.8 → 253.1 | ✅
+  - lane_left_marked: 7 points | y: 579.3 → 252.8 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.2 → 277.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0004.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 433.5 → 254.7 | ✅
+  - lane_left_marked: 7 points | y: 580.7 → 254.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.2 → 274.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0005.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 442.0 → 262.1 | ✅
+  - lane_left_marked: 7 points | y: 583.8 → 255.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.8 → 285.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0006.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 442.0 → 260.7 | ✅
+  - lane_left_marked: 7 points | y: 577.1 → 255.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.8 → 285.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0007.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 441.9 → 263.8 | ✅
+  - lane_left_marked: 7 points | y: 573.1 → 259.0 | ✅
+  - lane_right_edge_marked: 4 points | y: 577.8 → 283.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0008.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 440.5 → 259.3 | ✅
+  - lane_left_marked: 7 points | y: 577.8 → 260.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 577.8 → 283.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0009.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 435.1 → 259.8 | ✅
+  - lane_left_marked: 7 points | y: 577.8 → 261.0 | ✅
+  - lane_right_edge_marked: 4 points | y: 578.8 → 279.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0010.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 433.1 → 260.6 | ✅
+  - lane_left_marked: 7 points | y: 579.5 → 260.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.9 → 284.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0011.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 430.8 → 261.5 | ✅
+  - lane_left_marked: 7 points | y: 580.4 → 261.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.2 → 276.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0012.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 430.3 → 261.5 | ✅
+  - lane_left_marked: 7 points | y: 584.2 → 259.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.2 → 276.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0013.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 430.8 → 263.9 | ✅
+  - lane_left_marked: 7 points | y: 577.1 → 261.5 | ✅
+  - lane_right_edge_marked: 5 points | y: 577.1 → 276.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0014.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 428.6 → 267.7 | ✅
+  - lane_left_marked: 7 points | y: 577.1 → 266.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.3 → 279.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0015.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 428.6 → 268.6 | ✅
+  - lane_left_marked: 7 points | y: 576.6 → 271.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 578.9 → 295.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0016.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 428.6 → 268.7 | ✅
+  - lane_left_marked: 7 points | y: 576.6 → 271.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 578.9 → 295.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0017.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 434.6 → 271.7 | ✅
+  - lane_left_marked: 7 points | y: 580.8 → 272.3 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.9 → 289.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0018.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 443.2 → 272.6 | ✅
+  - lane_left_marked: 7 points | y: 580.8 → 276.0 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.9 → 288.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0019.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 441.1 → 270.6 | ✅
+  - lane_left_marked: 7 points | y: 579.7 → 276.8 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.4 → 288.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0020.json (3 lanes):
+  - lane_left_edge_marked: 9 points | y: 442.7 → 271.4 | ✅
+  - lane_left_marked: 5 points | y: 578.5 → 282.2 | ✅
+  - lane_right_edge_marked: 3 points | y: 577.5 → 298.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0021.json (3 lanes):
+  - lane_left_edge_marked: 9 points | y: 448.7 → 271.8 | ✅
+  - lane_left_marked: 5 points | y: 578.5 → 282.2 | ✅
+  - lane_right_edge_marked: 3 points | y: 578.9 → 285.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0022.json (4 lanes):
+  - lane_left_edge_marked: 7 points | y: 441.9 → 270.6 | ✅
+  - lane_left_marked: 5 points | y: 578.5 → 282.2 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.1 → 285.1 | ✅
+  - lane_right_busstop: 4 points | y: 293.2 → 268.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0023.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 441.9 → 270.9 | ✅
+  - lane_left_marked: 5 points | y: 578.5 → 281.7 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.1 → 285.1 | ✅
+  - lane_right_busstop: 4 points | y: 328.6 → 270.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0024.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 442.3 → 273.9 | ✅
+  - lane_left_marked: 5 points | y: 580.2 → 283.4 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.1 → 285.1 | ✅
+  - lane_right_busstop: 4 points | y: 342.3 → 273.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0025.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 440.5 → 274.6 | ✅
+  - lane_left_marked: 4 points | y: 578.8 → 287.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.7 → 307.0 | ✅
+  - lane_right_busstop: 4 points | y: 338.6 → 274.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0026.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 440.5 → 275.4 | ✅
+  - lane_left_marked: 4 points | y: 579.1 → 287.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.1 → 293.6 | ✅
+  - lane_right_busstop: 4 points | y: 390.5 → 275.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0027.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 441.5 → 274.7 | ✅
+  - lane_left_marked: 4 points | y: 579.1 → 282.0 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.4 → 294.5 | ✅
+  - lane_right_busstop: 4 points | y: 577.8 → 276.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0028.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 441.6 → 272.5 | ✅
+  - lane_left_marked: 4 points | y: 579.1 → 282.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.1 → 286.0 | ✅
+  - lane_right_busstop: 4 points | y: 525.6 → 275.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0029.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 443.3 → 271.8 | ✅
+  - lane_left_marked: 4 points | y: 580.3 → 279.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.5 → 281.5 | ✅
+  - lane_right_busstop: 4 points | y: 475.2 → 274.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0030.json (4 lanes):
+  - lane_left_edge_marked: 7 points | y: 447.2 → 279.5 | ✅
+  - lane_left_marked: 4 points | y: 579.1 → 287.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 573.4 → 299.1 | ✅
+  - lane_right_busstop: 4 points | y: 448.0 → 279.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0031.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 446.7 → 279.5 | ✅
+  - lane_left_marked: 4 points | y: 577.9 → 285.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.4 → 289.2 | ✅
+  - lane_right_busstop: 4 points | y: 451.0 → 282.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0032.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 449.5 → 280.4 | ✅
+  - lane_left_marked: 4 points | y: 578.2 → 285.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 578.8 → 288.5 | ✅
+  - lane_right_busstop: 4 points | y: 450.2 → 287.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0033.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 449.5 → 279.4 | ✅
+  - lane_left_marked: 4 points | y: 576.6 → 283.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.5 → 285.8 | ✅
+  - lane_right_busstop: 3 points | y: 453.1 → 290.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0034.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 445.7 → 278.4 | ✅
+  - lane_left_marked: 4 points | y: 576.6 → 283.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.5 → 283.4 | ✅
+  - lane_right_busstop: 3 points | y: 453.1 → 290.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0035.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 446.4 → 272.6 | ✅
+  - lane_left_marked: 4 points | y: 580.4 → 280.6 | ✅
+  - lane_right_edge_marked: 3 points | y: 583.8 → 287.6 | ✅
+  - lane_right_busstop: 3 points | y: 451.0 → 301.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0036.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 445.9 → 272.3 | ✅
+  - lane_left_marked: 4 points | y: 580.3 → 281.0 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.8 → 282.2 | ✅
+  - lane_right_busstop: 3 points | y: 451.0 → 312.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0037.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 445.9 → 272.3 | ✅
+  - lane_left_marked: 4 points | y: 581.1 → 280.6 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.8 → 281.4 | ✅
+  - lane_right_busstop: 3 points | y: 440.9 → 324.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0038.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 445.9 → 272.3 | ✅
+  - lane_left_marked: 4 points | y: 580.9 → 282.3 | ✅
+  - lane_right_edge_marked: 3 points | y: 574.8 → 280.6 | ✅
+  - lane_right_busstop: 3 points | y: 474.1 → 344.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0039.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 445.9 → 273.1 | ✅
+  - lane_left_marked: 4 points | y: 579.8 → 281.4 | ✅
+  - lane_right_edge_marked: 3 points | y: 581.4 → 277.9 | ✅
+  - lane_right_busstop: 3 points | y: 518.1 → 383.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0040.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 451.0 → 275.2 | ✅
+  - lane_left_marked: 4 points | y: 583.2 → 289.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.4 → 288.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0041.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 454.0 → 275.2 | ✅
+  - lane_left_marked: 4 points | y: 583.2 → 282.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.4 → 281.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0042.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 462.1 → 277.8 | ✅
+  - lane_left_marked: 4 points | y: 583.2 → 282.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 573.1 → 283.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0043.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 468.7 → 283.4 | ✅
+  - lane_left_marked: 4 points | y: 584.0 → 283.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.0 → 285.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0044.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 472.1 → 286.8 | ✅
+  - lane_left_marked: 4 points | y: 584.5 → 290.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.2 → 293.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0045.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 464.4 → 286.2 | ✅
+  - lane_left_marked: 4 points | y: 583.2 → 288.2 | ✅
+  - lane_right_edge_marked: 3 points | y: 583.9 → 293.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0046.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 454.9 → 282.5 | ✅
+  - lane_left_marked: 4 points | y: 579.7 → 283.6 | ✅
+  - lane_right_edge_marked: 3 points | y: 577.5 → 291.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0047.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 449.5 → 282.8 | ✅
+  - lane_left_marked: 4 points | y: 580.5 → 281.1 | ✅
+  - lane_right_edge_marked: 3 points | y: 584.7 → 288.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0048.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 443.8 → 283.3 | ✅
+  - lane_left_marked: 4 points | y: 581.3 → 280.1 | ✅
+  - lane_right_edge_marked: 3 points | y: 584.7 → 289.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0049.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 440.1 → 283.6 | ✅
+  - lane_left_marked: 4 points | y: 582.7 → 280.1 | ✅
+  - lane_right_edge_marked: 3 points | y: 577.0 → 288.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0051.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 434.1 → 283.8 | ✅
+  - lane_left_marked: 4 points | y: 577.7 → 283.9 | ✅
+  - lane_right_edge_marked: 3 points | y: 579.8 → 293.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0052.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 432.1 → 284.9 | ✅
+  - lane_left_marked: 4 points | y: 582.6 → 284.1 | ✅
+  - lane_right_edge_marked: 3 points | y: 578.0 → 287.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0053.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 428.6 → 282.1 | ✅
+  - lane_left_marked: 5 points | y: 581.4 → 284.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.1 → 287.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0054.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 427.6 → 281.4 | ✅
+  - lane_left_marked: 5 points | y: 578.2 → 286.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.1 → 285.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0055.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 430.8 → 277.0 | ✅
+  - lane_left_marked: 6 points | y: 582.3 → 284.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.1 → 282.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0056.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 430.2 → 274.2 | ✅
+  - lane_left_marked: 6 points | y: 580.9 → 283.0 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.5 → 278.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0057.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 426.7 → 271.8 | ✅
+  - lane_left_marked: 6 points | y: 585.2 → 280.1 | ✅
+  - lane_right_edge_marked: 5 points | y: 575.8 → 274.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0058.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 425.8 → 268.1 | ✅
+  - lane_left_marked: 6 points | y: 582.0 → 276.9 | ✅
+  - lane_right_edge_marked: 5 points | y: 582.8 → 271.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0059.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 430.5 → 268.3 | ✅
+  - lane_left_marked: 6 points | y: 575.9 → 277.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.5 → 270.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0060.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 445.4 → 274.3 | ✅
+  - lane_left_marked: 5 points | y: 581.4 → 285.1 | ✅
+  - lane_right_edge_marked: 7 points | y: 584.2 → 275.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0061.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 445.4 → 272.8 | ✅
+  - lane_left_marked: 5 points | y: 580.0 → 282.1 | ✅
+  - lane_right_edge_marked: 6 points | y: 584.0 → 272.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0062.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 440.8 → 269.6 | ✅
+  - lane_left_marked: 5 points | y: 581.7 → 277.9 | ✅
+  - lane_right_edge_marked: 6 points | y: 581.0 → 270.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0063.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 432.3 → 264.0 | ✅
+  - lane_left_marked: 5 points | y: 579.7 → 272.9 | ✅
+  - lane_right_edge_marked: 6 points | y: 583.1 → 267.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0064.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 422.1 → 261.5 | ✅
+  - lane_left_marked: 5 points | y: 575.1 → 269.4 | ✅
+  - lane_right_edge_marked: 6 points | y: 578.5 → 266.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0065.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 425.1 → 260.6 | ✅
+  - lane_left_marked: 5 points | y: 583.0 → 276.7 | ✅
+  - lane_right_edge_marked: 9 points | y: 582.6 → 269.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0066.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 426.8 → 259.6 | ✅
+  - lane_left_marked: 5 points | y: 577.3 → 271.0 | ✅
+  - lane_right_edge_marked: 9 points | y: 582.4 → 265.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0067.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 424.8 → 260.9 | ✅
+  - lane_left_marked: 5 points | y: 578.0 → 268.5 | ✅
+  - lane_right_edge_marked: 8 points | y: 581.2 → 264.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0068.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 421.2 → 259.3 | ✅
+  - lane_left_marked: 5 points | y: 575.1 → 268.7 | ✅
+  - lane_right_edge_marked: 8 points | y: 581.2 → 264.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0069.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 423.6 → 260.3 | ✅
+  - lane_left_marked: 5 points | y: 579.8 → 271.0 | ✅
+  - lane_right_edge_marked: 8 points | y: 579.8 → 261.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0070.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 427.8 → 261.0 | ✅
+  - lane_left_marked: 5 points | y: 581.8 → 274.2 | ✅
+  - lane_right_edge_marked: 8 points | y: 582.0 → 256.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0071.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 431.7 → 263.5 | ✅
+  - lane_left_marked: 5 points | y: 578.7 → 274.4 | ✅
+  - lane_right_edge_marked: 8 points | y: 582.8 → 253.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0072.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 433.0 → 264.8 | ✅
+  - lane_left_marked: 5 points | y: 578.7 → 275.5 | ✅
+  - lane_right_edge_marked: 8 points | y: 582.2 → 254.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0073.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 433.3 → 265.0 | ✅
+  - lane_left_marked: 5 points | y: 582.5 → 273.5 | ✅
+  - lane_right_edge_marked: 8 points | y: 582.5 → 253.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0074.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 435.7 → 267.5 | ✅
+  - lane_left_marked: 5 points | y: 577.3 → 277.5 | ✅
+  - lane_right_edge_marked: 8 points | y: 582.6 → 257.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0075.json (3 lanes):
+  - lane_left_edge_marked: 9 points | y: 444.6 → 273.9 | ✅
+  - lane_left_marked: 5 points | y: 582.8 → 288.2 | ✅
+  - lane_right_edge_marked: 7 points | y: 583.9 → 266.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0076.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 448.1 → 268.9 | ✅
+  - lane_left_marked: 5 points | y: 568.7 → 279.2 | ✅
+  - lane_right_edge_marked: 7 points | y: 576.7 → 262.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0077.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 446.6 → 267.9 | ✅
+  - lane_left_marked: 5 points | y: 575.9 → 278.2 | ✅
+  - lane_right_edge_marked: 7 points | y: 576.7 → 264.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0078.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 444.2 → 267.7 | ✅
+  - lane_left_marked: 5 points | y: 573.3 → 280.1 | ✅
+  - lane_right_edge_marked: 7 points | y: 580.4 → 265.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0079.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 441.7 → 266.5 | ✅
+  - lane_left_marked: 5 points | y: 573.4 → 278.4 | ✅
+  - lane_right_edge_marked: 7 points | y: 582.9 → 266.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0080.json (3 lanes):
+  - lane_left_edge_marked: 11 points | y: 443.4 → 267.9 | ✅
+  - lane_left_marked: 5 points | y: 583.8 → 279.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 578.6 → 272.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0081.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 441.2 → 268.1 | ✅
+  - lane_left_marked: 5 points | y: 577.7 → 273.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.6 → 272.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0082.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 438.6 → 265.6 | ✅
+  - lane_left_marked: 5 points | y: 575.1 → 271.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 584.1 → 267.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0083.json (3 lanes):
+  - lane_left_edge_marked: 9 points | y: 443.7 → 263.4 | ✅
+  - lane_left_marked: 5 points | y: 579.6 → 266.1 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.5 → 267.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0084.json (3 lanes):
+  - lane_left_edge_marked: 9 points | y: 441.5 → 261.2 | ✅
+  - lane_left_marked: 5 points | y: 579.1 → 270.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.6 → 273.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0086.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 447.4 → 262.5 | ✅
+  - lane_left_marked: 5 points | y: 580.7 → 274.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 576.5 → 278.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0087.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 449.6 → 266.1 | ✅
+  - lane_left_marked: 5 points | y: 580.8 → 276.5 | ✅
+  - lane_right_edge_marked: 5 points | y: 577.1 → 279.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0088.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 449.1 → 265.6 | ✅
+  - lane_left_marked: 5 points | y: 577.8 → 274.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 574.5 → 288.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0089.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 446.6 → 263.1 | ✅
+  - lane_left_marked: 5 points | y: 578.8 → 271.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 575.9 → 284.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0090.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 442.1 → 258.2 | ✅
+  - lane_left_marked: 5 points | y: 581.9 → 270.8 | ✅
+  - lane_right_edge_marked: 4 points | y: 585.3 → 270.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0091.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 442.1 → 257.9 | ✅
+  - lane_left_marked: 5 points | y: 581.9 → 274.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 311.8 → 288.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0092.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 449.5 → 257.6 | ✅
+  - lane_left_marked: 5 points | y: 581.6 → 275.0 | ✅
+  - lane_right_edge_marked: 4 points | y: 307.4 → 287.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0093.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 449.2 → 258.8 | ✅
+  - lane_left_marked: 5 points | y: 584.2 → 273.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 307.4 → 287.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0094.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 450.3 → 259.4 | ✅
+  - lane_left_marked: 5 points | y: 582.9 → 270.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 302.6 → 282.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0095.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 449.8 → 255.1 | ✅
+  - lane_left_marked: 5 points | y: 574.4 → 270.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.4 → 279.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0096.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 449.1 → 255.4 | ✅
+  - lane_left_marked: 5 points | y: 574.4 → 273.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.4 → 280.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0097.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 449.1 → 255.4 | ✅
+  - lane_left_marked: 5 points | y: 582.1 → 271.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.1 → 278.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0098.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 447.7 → 255.6 | ✅
+  - lane_left_marked: 5 points | y: 580.7 → 270.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 578.9 → 278.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0099.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 447.7 → 255.6 | ✅
+  - lane_left_marked: 5 points | y: 578.8 → 270.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 578.8 → 277.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0100.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 445.0 → 252.3 | ✅
+  - lane_left_marked: 5 points | y: 580.3 → 266.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.1 → 277.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0101.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 445.0 → 256.6 | ✅
+  - lane_left_marked: 5 points | y: 582.3 → 267.8 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.4 → 278.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0102.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 445.0 → 259.7 | ✅
+  - lane_left_marked: 5 points | y: 582.9 → 270.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 577.2 → 274.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0103.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 444.5 → 259.2 | ✅
+  - lane_left_marked: 5 points | y: 583.4 → 270.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 583.4 → 275.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0104.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 447.2 → 261.5 | ✅
+  - lane_left_marked: 5 points | y: 578.8 → 272.4 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.6 → 272.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0106.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 453.5 → 264.7 | ✅
+  - lane_left_marked: 5 points | y: 581.6 → 272.9 | ✅
+  - lane_right_edge_marked: 5 points | y: 584.0 → 276.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0107.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 457.0 → 269.0 | ✅
+  - lane_left_marked: 5 points | y: 582.9 → 272.5 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.4 → 275.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0108.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 454.4 → 267.3 | ✅
+  - lane_left_marked: 5 points | y: 581.2 → 275.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 582.0 → 277.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0109.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 458.3 → 273.5 | ✅
+  - lane_left_marked: 5 points | y: 579.9 → 269.9 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.0 → 278.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0110.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 463.0 → 262.6 | ✅
+  - lane_left_marked: 4 points | y: 581.9 → 275.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.3 → 280.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0111.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 458.2 → 268.3 | ✅
+  - lane_left_marked: 4 points | y: 580.3 → 275.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 576.8 → 278.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0112.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 456.3 → 267.6 | ✅
+  - lane_left_marked: 4 points | y: 578.9 → 273.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 576.8 → 278.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0113.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 456.5 → 270.0 | ✅
+  - lane_left_marked: 4 points | y: 583.9 → 274.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.1 → 277.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0114.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 457.9 → 269.9 | ✅
+  - lane_left_marked: 4 points | y: 583.2 → 276.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.6 → 276.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0115.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 460.2 → 265.3 | ✅
+  - lane_left_marked: 5 points | y: 580.8 → 271.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.3 → 282.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0116.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 462.5 → 268.5 | ✅
+  - lane_left_marked: 5 points | y: 581.3 → 280.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.0 → 283.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0117.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 464.1 → 269.4 | ✅
+  - lane_left_marked: 5 points | y: 583.2 → 282.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.7 → 281.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0118.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 465.1 → 271.9 | ✅
+  - lane_left_marked: 5 points | y: 578.9 → 284.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.4 → 281.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0119.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 465.4 → 269.1 | ✅
+  - lane_left_marked: 5 points | y: 585.8 → 282.1 | ✅
+  - lane_right_edge_marked: 5 points | y: 587.8 → 278.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0120.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 469.8 → 268.4 | ✅
+  - lane_left_marked: 5 points | y: 581.9 → 285.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.3 → 283.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0121.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 467.1 → 268.4 | ✅
+  - lane_left_marked: 5 points | y: 579.4 → 287.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.5 → 280.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0122.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 467.1 → 268.4 | ✅
+  - lane_left_marked: 5 points | y: 579.4 → 283.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.9 → 275.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0123.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 466.1 → 267.6 | ✅
+  - lane_left_marked: 5 points | y: 577.5 → 281.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.7 → 278.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0124.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 466.5 → 268.0 | ✅
+  - lane_left_marked: 5 points | y: 580.5 → 282.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 585.0 → 275.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0125.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 468.7 → 268.0 | ✅
+  - lane_left_marked: 5 points | y: 582.2 → 283.8 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.1 → 277.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0126.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 468.7 → 268.0 | ✅
+  - lane_left_marked: 5 points | y: 582.3 → 280.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.9 → 272.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0127.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 468.7 → 270.4 | ✅
+  - lane_left_marked: 5 points | y: 579.8 → 281.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.6 → 269.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0128.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 467.6 → 272.7 | ✅
+  - lane_left_marked: 5 points | y: 577.1 → 278.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.8 → 281.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0129.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 462.5 → 274.3 | ✅
+  - lane_left_marked: 5 points | y: 581.8 → 278.0 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.5 → 287.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0130.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 459.2 → 266.1 | ✅
+  - lane_left_marked: 5 points | y: 577.6 → 274.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.2 → 279.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0131.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 458.9 → 266.8 | ✅
+  - lane_left_marked: 5 points | y: 581.7 → 275.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.8 → 278.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0132.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 455.7 → 274.0 | ✅
+  - lane_left_marked: 5 points | y: 584.0 → 270.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.9 → 278.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0133.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 448.5 → 266.8 | ✅
+  - lane_left_marked: 5 points | y: 580.4 → 264.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.6 → 272.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0134.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 450.5 → 264.3 | ✅
+  - lane_left_marked: 5 points | y: 575.7 → 264.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.5 → 271.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0135.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 450.2 → 264.3 | ✅
+  - lane_left_marked: 5 points | y: 578.3 → 265.8 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.1 → 273.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0136.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 453.1 → 267.8 | ✅
+  - lane_left_marked: 5 points | y: 576.4 → 266.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.3 → 274.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0137.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 452.6 → 271.2 | ✅
+  - lane_left_marked: 5 points | y: 583.9 → 272.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 577.8 → 276.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0138.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 452.6 → 275.6 | ✅
+  - lane_left_marked: 5 points | y: 580.4 → 274.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 584.0 → 283.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0139.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 454.2 → 283.6 | ✅
+  - lane_left_marked: 5 points | y: 579.8 → 281.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.0 → 287.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0140.json (3 lanes):
+  - lane_left_edge_marked: 8 points | y: 459.2 → 285.2 | ✅
+  - lane_left_marked: 5 points | y: 582.7 → 279.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.1 → 290.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0141.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 461.9 → 287.6 | ✅
+  - lane_left_marked: 5 points | y: 579.6 → 283.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.9 → 291.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0142.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 462.6 → 288.2 | ✅
+  - lane_left_marked: 5 points | y: 578.8 → 282.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.5 → 288.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0143.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 460.6 → 286.3 | ✅
+  - lane_left_marked: 5 points | y: 582.9 → 281.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.3 → 288.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0144.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 456.9 → 288.5 | ✅
+  - lane_left_marked: 5 points | y: 582.6 → 279.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.3 → 286.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0146.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 451.5 → 288.5 | ✅
+  - lane_left_marked: 5 points | y: 580.2 → 279.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.0 → 283.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0147.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 451.5 → 295.8 | ✅
+  - lane_left_marked: 5 points | y: 582.5 → 284.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.6 → 288.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0148.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 447.8 → 292.1 | ✅
+  - lane_left_marked: 5 points | y: 578.7 → 282.1 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.4 → 284.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0149.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 453.6 → 287.4 | ✅
+  - lane_left_marked: 5 points | y: 583.3 → 279.3 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.4 → 279.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0150.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 456.5 → 281.8 | ✅
+  - lane_left_marked: 8 points | y: 582.3 → 281.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.3 → 282.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0151.json (3 lanes):
+  - lane_left_edge_marked: 7 points | y: 453.3 → 281.1 | ✅
+  - lane_left_marked: 7 points | y: 579.8 → 281.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 580.6 → 283.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0152.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 454.5 → 282.0 | ✅
+  - lane_left_marked: 6 points | y: 581.3 → 284.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.2 → 282.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0153.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 457.6 → 281.1 | ✅
+  - lane_left_marked: 6 points | y: 584.1 → 284.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 583.4 → 282.8 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0154.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 454.6 → 280.0 | ✅
+  - lane_left_marked: 6 points | y: 581.9 → 282.4 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.6 → 286.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0156.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 463.4 → 277.4 | ✅
+  - lane_left_marked: 6 points | y: 579.1 → 279.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 577.5 → 283.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0157.json (3 lanes):
+  - lane_left_edge_marked: 6 points | y: 467.1 → 277.4 | ✅
+  - lane_left_marked: 6 points | y: 579.1 → 279.6 | ✅
+  - lane_right_edge_marked: 4 points | y: 581.5 → 283.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0158.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 462.9 → 272.3 | ✅
+  - lane_left_marked: 6 points | y: 579.3 → 276.7 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.3 → 281.1 | ✅
+  - lane_right_busstop: 4 points | y: 320.4 → 272.1 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0159.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 463.6 → 274.5 | ✅
+  - lane_left_marked: 6 points | y: 584.0 → 279.9 | ✅
+  - lane_right_edge_marked: 4 points | y: 579.1 → 281.2 | ✅
+  - lane_right_busstop: 4 points | y: 341.8 → 275.9 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0161.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 468.0 → 272.6 | ✅
+  - lane_left_marked: 6 points | y: 579.4 → 280.2 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.7 → 280.0 | ✅
+  - lane_right_busstop: 4 points | y: 584.6 → 278.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0162.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 470.7 → 276.5 | ✅
+  - lane_left_marked: 6 points | y: 579.6 → 281.9 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.3 → 282.0 | ✅
+  - lane_right_busstop: 4 points | y: 583.8 → 282.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0163.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 467.0 → 272.8 | ✅
+  - lane_left_marked: 6 points | y: 581.4 → 281.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 584.0 → 279.2 | ✅
+  - lane_right_busstop: 4 points | y: 551.0 → 282.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0164.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 464.9 → 270.7 | ✅
+  - lane_left_marked: 6 points | y: 583.4 → 278.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.8 → 276.4 | ✅
+  - lane_right_busstop: 4 points | y: 480.8 → 279.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0166.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 461.7 → 271.1 | ✅
+  - lane_left_marked: 6 points | y: 580.6 → 275.8 | ✅
+  - lane_right_edge_marked: 5 points | y: 582.8 → 276.1 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 283.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0167.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 465.4 → 270.8 | ✅
+  - lane_left_marked: 6 points | y: 581.3 → 273.5 | ✅
+  - lane_right_edge_marked: 5 points | y: 582.3 → 275.9 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 286.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0168.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 465.2 → 270.8 | ✅
+  - lane_left_marked: 6 points | y: 581.1 → 273.9 | ✅
+  - lane_right_edge_marked: 5 points | y: 581.1 → 277.3 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 289.5 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0169.json (4 lanes):
+  - lane_left_edge_marked: 6 points | y: 465.2 → 267.2 | ✅
+  - lane_left_marked: 6 points | y: 580.8 → 270.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 580.8 → 275.7 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 292.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0170.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 460.8 → 269.0 | ✅
+  - lane_left_marked: 6 points | y: 578.2 → 270.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 583.9 → 273.2 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 298.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0171.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 458.6 → 267.6 | ✅
+  - lane_left_marked: 6 points | y: 583.9 → 271.2 | ✅
+  - lane_right_edge_marked: 5 points | y: 582.6 → 272.8 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 308.6 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0172.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 456.5 → 272.1 | ✅
+  - lane_left_marked: 6 points | y: 585.6 → 274.1 | ✅
+  - lane_right_edge_marked: 5 points | y: 585.1 → 278.3 | ✅
+  - lane_right_busstop: 4 points | y: 438.3 → 330.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0173.json (4 lanes):
+  - lane_left_edge_marked: 5 points | y: 451.9 → 270.3 | ✅
+  - lane_left_marked: 6 points | y: 583.4 → 273.8 | ✅
+  - lane_right_edge_marked: 5 points | y: 583.2 → 277.1 | ✅
+  - lane_right_busstop: 3 points | y: 468.9 → 359.2 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0174.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 450.3 → 267.0 | ✅
+  - lane_left_marked: 6 points | y: 581.6 → 272.0 | ✅
+  - lane_right_edge_marked: 5 points | y: 583.2 → 278.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0176.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 442.2 → 265.3 | ✅
+  - lane_left_marked: 6 points | y: 583.6 → 269.6 | ✅
+  - lane_right_edge_marked: 5 points | y: 577.9 → 276.0 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0177.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 443.8 → 263.9 | ✅
+  - lane_left_marked: 6 points | y: 578.3 → 267.5 | ✅
+  - lane_right_edge_marked: 5 points | y: 583.3 → 277.3 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0178.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 440.5 → 260.6 | ✅
+  - lane_left_marked: 6 points | y: 578.5 → 263.7 | ✅
+  - lane_right_edge_marked: 5 points | y: 578.5 → 273.4 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0179.json (3 lanes):
+  - lane_left_edge_marked: 5 points | y: 440.9 → 257.8 | ✅
+  - lane_left_marked: 7 points | y: 585.1 → 258.8 | ✅
+  - lane_right_edge_marked: 5 points | y: 579.6 → 269.7 | ✅
+
+📝 20180625_40xlbygg_59.12134_18.08344_65/frame_0180.json (3 lanes):
+  - lane_left_edge_marked: 10 points | y: 443.5 → 265.5 | ✅
+  - lane_left_marked: 8 points | y: 583.4 → 255.5 | ✅
+  - lane_right_edge_marked: 4 points | y: 582.7 → 271.4 | ✅

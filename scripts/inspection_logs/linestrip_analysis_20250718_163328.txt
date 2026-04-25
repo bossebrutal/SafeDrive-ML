@@ -1,0 +1,177 @@
+
+📂 Mapp: ../annotations/20180625_70regn4skog_59.09444_18.17923_50_val
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0000.json (3 lanes):
+  - lane_left_edge_solid_marked: 9 points | y: 465.9 → 270.3 | ✅
+  - lane_middle_left_marked: 11 points | y: 589.0 → 270.9 | ✅
+  - lane_right_edge_marked: 8 points | y: 589.0 → 269.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0001.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 473.4 → 283.9 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 282.6 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 283.1 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0004.json (3 lanes):
+  - lane_left_edge_solid_marked: 9 points | y: 472.6 → 283.7 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 284.5 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 284.8 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0005.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 470.4 → 282.9 | ✅
+  - lane_middle_left_marked: 8 points | y: 589.0 → 281.9 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 282.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0006.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 465.9 → 279.2 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 282.0 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 282.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0017.json (3 lanes):
+  - lane_left_edge_solid_marked: 12 points | y: 465.1 → 246.7 | ✅
+  - lane_middle_left_marked: 11 points | y: 589.0 → 246.5 | ✅
+  - lane_right_edge_marked: 11 points | y: 589.0 → 247.7 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0018.json (3 lanes):
+  - lane_left_edge_solid_marked: 12 points | y: 465.4 → 247.4 | ✅
+  - lane_middle_left_marked: 12 points | y: 589.0 → 246.5 | ✅
+  - lane_right_edge_marked: 10 points | y: 588.0 → 246.8 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0024.json (3 lanes):
+  - lane_left_edge_solid_marked: 9 points | y: 477.8 → 248.0 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 247.4 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 248.8 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0025.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 481.8 → 249.6 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 248.9 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 248.5 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0030.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 487.5 → 253.1 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 255.5 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 255.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0031.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 489.0 → 254.0 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 255.1 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 255.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0041.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 465.9 → 261.3 | ✅
+  - lane_middle_left_marked: 7 points | y: 588.0 → 264.3 | ✅
+  - lane_right_edge_marked: 8 points | y: 589.0 → 264.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0042.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 465.9 → 257.6 | ✅
+  - lane_middle_left_marked: 7 points | y: 589.0 → 260.0 | ✅
+  - lane_right_edge_marked: 8 points | y: 589.0 → 262.4 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0050.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 449.5 → 278.5 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 280.8 | ✅
+  - lane_right_edge_marked: 11 points | y: 589.0 → 283.2 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0051.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 450.2 → 273.1 | ✅
+  - lane_middle_left_marked: 8 points | y: 589.0 → 273.8 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 278.2 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0063.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 453.2 → 251.9 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 254.2 | ✅
+  - lane_right_edge_marked: 11 points | y: 588.0 → 260.6 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0064.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 445.5 → 244.0 | ✅
+  - lane_middle_left_marked: 8 points | y: 589.0 → 246.3 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 243.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0074.json (3 lanes):
+  - lane_left_edge_solid_marked: 11 points | y: 462.9 → 249.9 | ✅
+  - lane_middle_left_marked: 7 points | y: 589.0 → 249.6 | ✅
+  - lane_right_edge_marked: 11 points | y: 589.0 → 248.4 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0075.json (3 lanes):
+  - lane_left_edge_solid_marked: 11 points | y: 462.9 → 254.3 | ✅
+  - lane_middle_left_marked: 8 points | y: 588.0 → 254.4 | ✅
+  - lane_right_edge_marked: 8 points | y: 589.0 → 253.7 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0092.json (3 lanes):
+  - lane_left_edge_solid_marked: 11 points | y: 460.7 → 264.0 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 263.8 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 261.8 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0095.json (3 lanes):
+  - lane_left_edge_solid_marked: 12 points | y: 453.2 → 259.8 | ✅
+  - lane_middle_left_marked: 9 points | y: 589.0 → 258.8 | ✅
+  - lane_right_edge_marked: 11 points | y: 589.0 → 257.8 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0100.json (3 lanes):
+  - lane_left_edge_solid_marked: 12 points | y: 451.0 → 252.7 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 250.8 | ✅
+  - lane_right_edge_marked: 11 points | y: 589.0 → 243.4 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0105.json (3 lanes):
+  - lane_left_edge_solid_marked: 11 points | y: 447.2 → 245.1 | ✅
+  - lane_middle_left_marked: 11 points | y: 589.0 → 245.5 | ✅
+  - lane_right_edge_marked: 13 points | y: 589.0 → 243.1 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0106.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 453.2 → 244.3 | ✅
+  - lane_middle_left_marked: 12 points | y: 589.0 → 244.5 | ✅
+  - lane_right_edge_marked: 12 points | y: 589.0 → 244.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0116.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 462.9 → 237.6 | ✅
+  - lane_middle_left_marked: 8 points | y: 588.0 → 237.9 | ✅
+  - lane_right_edge_marked: 9 points | y: 589.0 → 235.6 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0130.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 484.6 → 251.1 | ✅
+  - lane_middle_left_marked: 10 points | y: 589.0 → 251.3 | ✅
+  - lane_right_edge_marked: 9 points | y: 588.0 → 252.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0147.json (3 lanes):
+  - lane_left_edge_solid_marked: 9 points | y: 477.1 → 256.9 | ✅
+  - lane_middle_left_marked: 9 points | y: 588.0 → 256.4 | ✅
+  - lane_right_edge_marked: 9 points | y: 588.0 → 257.1 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0154.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 494.2 → 272.3 | ✅
+  - lane_middle_left_marked: 8 points | y: 589.0 → 270.6 | ✅
+  - lane_right_edge_marked: 7 points | y: 589.0 → 268.9 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0156.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 492.8 → 267.1 | ✅
+  - lane_middle_left_marked: 5 points | y: 589.0 → 265.3 | ✅
+  - lane_right_edge_marked: 8 points | y: 588.0 → 262.2 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0157.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 496.5 → 270.3 | ✅
+  - lane_middle_left_marked: 6 points | y: 589.0 → 266.9 | ✅
+  - lane_right_edge_marked: 8 points | y: 588.0 → 265.0 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0158.json (3 lanes):
+  - lane_left_edge_solid_marked: 8 points | y: 507.7 → 266.3 | ✅
+  - lane_middle_left_marked: 5 points | y: 589.0 → 264.6 | ✅
+  - lane_right_edge_marked: 8 points | y: 588.0 → 260.1 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0166.json (3 lanes):
+  - lane_left_edge_solid_marked: 7 points | y: 485.3 → 307.1 | ✅
+  - lane_middle_left_marked: 6 points | y: 589.0 → 303.7 | ✅
+  - lane_right_edge_marked: 7 points | y: 589.0 → 302.7 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0167.json (3 lanes):
+  - lane_left_edge_solid_marked: 9 points | y: 486.8 → 307.6 | ✅
+  - lane_middle_left_marked: 6 points | y: 589.0 → 304.7 | ✅
+  - lane_right_edge_marked: 6 points | y: 589.0 → 303.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0174.json (3 lanes):
+  - lane_left_edge_solid_marked: 6 points | y: 489.0 → 276.1 | ✅
+  - lane_middle_left_marked: 6 points | y: 589.0 → 272.1 | ✅
+  - lane_right_edge_marked: 7 points | y: 588.0 → 269.3 | ✅
+
+📝 20180625_70regn4skog_59.09444_18.17923_50_val/frame_0179.json (3 lanes):
+  - lane_left_edge_solid_marked: 10 points | y: 494.3 → 296.1 | ✅
+  - lane_middle_left_marked: 7 points | y: 589.0 → 297.4 | ✅
+  - lane_right_edge_marked: 10 points | y: 589.0 → 297.7 | ✅

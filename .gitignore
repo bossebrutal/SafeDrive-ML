@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training artifacts
+checkpoints/
+logs/
+visualizations/
+inference_results/
+test_video_output/
+data/
+test_images/
+test_videos/
+
+# Windows zone identifier artifacts
+*.Zone.Identifier
